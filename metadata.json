@@ -1,0 +1,6 @@
+{
+  "name": "Shah Sports",
+  "description": "Global cricket companion for live score tracking, real-time ball-by-ball commentary, live match streaming across T20, ODI, and Test series, World Cup performance analytics, and player rankings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
